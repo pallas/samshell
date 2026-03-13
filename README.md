@@ -1,2 +1,2 @@
 # samshell
-My very own shell/ terminal/ command line
+[My](https://sam-fran.github.io/) very own shell/ terminal/ command line! 🎉
